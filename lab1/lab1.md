@@ -1,4 +1,4 @@
-# 2022年夏季《移动软件开发》实验报告
+# 2025年夏季《移动软件开发》实验报告
 
 
 
@@ -29,7 +29,7 @@
 
 创建成功后进行编译即可运行
 
-<img src="C:\Users\HP\Desktop\report_template.assets\image-20250825143529359.png" alt="image-20250825143529359" style="zoom:33%;" />
+<img src="C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825143529359.png" alt="image-20250825143529359" style="zoom:33%;" />
 
 2.手动创建小程序
 
@@ -47,7 +47,7 @@
 
 简化index.js和app.js文件
 
-<img src="C:\Users\HP\Desktop\report_template.assets\image-20250825163432094.png" alt="image-20250825163432094"  />
+<img src="C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825163432094.png" alt="image-20250825163432094"  />
 
 2.**页面配置**
 
@@ -67,13 +67,13 @@
 
 添加本地图片资源到images文件夹
 
-![image-20250825163510434](C:\Users\HP\Desktop\report_template.assets\image-20250825163510434.png)
+![image-20250825163510434](C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825163510434.png)
 
 4.**逻辑实现**
 
 在WXML中设置按钮获取用户信息：
 
-<img src="C:\Users\HP\Desktop\report_template.assets\image-20250825163547229.png" alt="image-20250825163547229" style="zoom: 67%;" />
+<img src="C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825163547229.png" alt="image-20250825163547229" style="zoom: 67%;" />
 
 
 
@@ -83,21 +83,21 @@
 
 创建成功后即可跳转至第一个界面，点击空白头像唤起选择微信头像，成功运行
 
-<img src="C:\Users\HP\Desktop\report_template.assets\image-20250825143529359.png" alt="image-20250825143529359" style="zoom:33%;" />
+<img src="C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825143529359.png" alt="image-20250825143529359" style="zoom:33%;" />
 
-<img src="C:\Users\HP\Desktop\report_template.assets\image-20250825143554916.png" alt="image-20250825143554916" style="zoom:33%;" />
+<img src="C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825143554916.png" alt="image-20250825143554916" style="zoom:33%;" />
 
-<img src="C:\Users\HP\Desktop\report_template.assets\image-20250825143629609.png" alt="image-20250825143629609" style="zoom:33%;" />
+<img src="C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825143629609.png" alt="image-20250825143629609" style="zoom:33%;" />
 
 2.手动创建小程序
 
 自动加载本地图片（未获取时）
 
-<img src="C:\Users\HP\Desktop\report_template.assets\image-20250825161444129.png" alt="image-20250825161444129" style="zoom:33%;" />
+<img src="C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825161444129.png" alt="image-20250825161444129" style="zoom:33%;" />
 
 点击获取后加载微信头像和昵称
 
-<img src="C:\Users\HP\Desktop\report_template.assets\image-20250825163810564.png" alt="image-20250825163810564" style="zoom:33%;" />
+<img src="C:\Users\HP\Desktop\移动软件开发\lab1\lab1.assets\image-20250825163810564.png" alt="image-20250825163810564" style="zoom:33%;" />
 
 
 
